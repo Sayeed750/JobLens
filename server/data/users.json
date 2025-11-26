@@ -1,0 +1,9 @@
+[
+  {
+    "id": "bbee2bc5-e6a0-433a-a67a-bafb910c13d5",
+    "name": "user1",
+    "email": "user1@gmail.com",
+    "passwordHash": "$2b$12$KBR/XuLNr1ScfeSozpTTWeON3KBp1OpWAfRfKeVzk/JVbnf/OhXUq",
+    "createdAt": "2025-10-30T18:55:04.163Z"
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "name": "pdf-analyzer-server",
+  "version": "0.1.0",
+  "description": "Express API for PDFAnalyzer authentication with JWT.",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node ./node_modules/nodemon/bin/nodemon.js src/index.js",
+    "start": "node src/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dommatrix": "^1.0.3",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.8.1",
+    "multer": "^2.0.2",
+    "pdf-parse": "^2.4.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
